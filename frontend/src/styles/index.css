@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg-gradient-from: #6366F1;
+  --bg-gradient-to: #EC4899;
+  --card-bg: rgba(255,255,255,0.9);
+}
+
+html, body, #root { height: 100%; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: linear-gradient(135deg, var(--bg-gradient-from), var(--bg-gradient-to)); }
+.app-shell { min-height: 100vh; padding-left: 16rem; }
+.card { background: var(--card-bg); backdrop-filter: blur(6px); border-radius: 12px; padding: 1rem; box-shadow: 0 6px 18px rgba(2,6,23,0.12); }
